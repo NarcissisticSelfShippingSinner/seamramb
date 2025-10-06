@@ -1,7 +1,11 @@
 ## SOMEWHERE LIKE [[Heaven]]
 ![tumblr_abe30b03d00c5852f854a79903974d79_d222e351_2048](https://github.com/user-attachments/assets/6a8369a6-42a4-44ab-a59f-218cbd8977f7)
 <img width="1280" height="204" alt="257ffd49f507df6c6233bf2e03db35011a08b3fc" src="https://github.com/user-attachments/assets/81af8c93-340c-4bc8-8942-191251f969de" />
-
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=flr9ujxk76mpy1wkg4x5d5ckv&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false">
+  </a>
+</p>
 ㅤㅤㅤㅤㅤRamb / Battat / Seam / Addispam
 ㅤThe polymikes n Sneotenna CEO in my mind I'd like to think.
 
